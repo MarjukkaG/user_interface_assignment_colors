@@ -1,0 +1,227 @@
+/* Mobiili ensin */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px 12px;
+    background: #ffffff;
+    font-family: Impact, sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 660px;
+    margin: 0 auto;
+}
+
+/* "COLORS"-laatikko */
+.header {
+    min-height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    background: #201e20;
+    color: white;
+    text-align: center;
+    box-shadow: 0 6px 10px #090808;
+    text-decoration: none;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: clamp(3rem, 12vw, 4rem);
+    text-decoration: none;
+}
+
+/* Värilaatikot */
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.color-card {
+    width: 100%; 
+    min-height: 130px;
+    padding: 12px 8px;
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 auto; 
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+    text-align: center;
+    text-decoration: none;
+    box-shadow:  0 6px 10px #090808;
+}
+
+.color-card h2 {
+    margin: 2px 0 0;
+    font-size: clamp(3rem, 12vw, 4rem);
+    text-decoration: none;
+    line-height: 1.1; 
+}
+
+/* "ICONS"-laatikko */
+.icons-card {
+    display: none; /* Alle 600 px "ICONS"-laatikko ei näy */
+    min-height: 110px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+    background: #201e20;
+    color: white;
+    text-align: center;
+    box-shadow: 0 6px 10px #090808;
+    text-decoration: none;
+}
+.icons-card h2 {
+    margin: 0;
+    font-size: clamp(3rem, 12vw, 4rem);
+    text-decoration: none;
+}
+
+.icon {
+    font-size: 2.2rem;
+    color: #000000;
+    margin-bottom: 4px;
+}
+
+.blue {
+    background-color: #07B4C2;
+}
+
+.green {
+    background-color: #67BC25;
+}
+
+.yellow {
+    background-color: #EFD000;
+}
+
+.red {
+    background-color: #C4000D;
+}
+
+/* BLUE-alisivu: jokaisella laatikolla oma sininen sävy */
+.blue-page .blue {
+    background-color: #59b9d4;
+}
+.blue-page .green {
+    background-color: #b7eaf8;
+}
+
+.blue-page .yellow {
+    background-color: #62d7f5;
+}
+
+.blue-page .red {
+    background-color: #4faec5;
+}
+
+/* GREEN-alisivu: jokaisella laatikolla oma vihreä sävy */
+.green-page .blue {
+    background-color: #80dc3e;   
+}
+
+.green-page .green {
+    background-color: #c4ff98;
+}
+
+.green-page .yellow {
+    background-color: #9bff4f;  
+}
+
+.green-page .red {
+     background-color: #78c53a;
+    
+}
+
+/* YELLOW-alisivu: jokaisella laatikolla oma keltainen sävy */
+.yellow-page .blue {
+    background-color: #fff252;
+}
+
+.yellow-page .green {
+    background-color: #fff7a0;
+}
+
+.yellow-page .yellow {
+    background-color: #fff95b;
+}
+
+.yellow-page .red {
+    background-color: #c8c247;
+}
+
+/* RED-sivu: jokaisella laatikolla oma punainen sävy */
+.red-page .blue {
+    background-color: #ff4d4d;
+}
+
+.red-page .green {
+    background-color: #ff9b95;
+}
+
+.red-page .yellow {
+    background-color: #ff6666;
+}
+
+.red-page .red {
+    background-color: #c83e3a;
+}
+
+/* Yli 600 px */
+@media (min-width: 601px) {
+    .container {
+        max-width: 100%;
+    }
+    
+    .header {
+         min-height: 110px;
+    }     
+
+    .cards {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+        
+    .color-card {
+        flex: 0 0 calc((100% - 16px) / 2);
+        width: auto;
+        min-width: 0;
+        min-height: 140px;
+    }
+
+    .icons-card {
+        display: flex; /* "ICONS"-laatikko näkyvissä */
+    }
+}
+
+/* Yli 960 px */
+@media (min-width: 961px) {
+    .container {
+        max-width: 960px;
+    }
+    
+    .header { 
+        min-height: 110px; 
+    }
+
+    .color-card { 
+        min-height: 140px; 
+    }
+     
+    .icons-card { 
+        min-height: 110px; 
+    }
+}
+
+
+
+
